@@ -24,9 +24,10 @@ public class Auto1 extends SequentialCommandGroup {
     // ballSubsystem.setFeederRoller(-.3);
     // ballSubsystem.setIntakeRoller(.4);
     // ballSubsystem.setLauncherRoller(.2);
-    double OverTime = Preferences.getDouble("OverAuto", 3);
+    double OverTime = Preferences.getDouble("OverAuto", 1.5);   
     double MatchTime = Preferences.getDouble("MatchLength", 3);
 
+    //67
     addCommands(
     // Drive backwards for .25 seconds. The driveArcadeAuto command factory
     // intentionally creates a command which does not end which allows us to control
@@ -42,7 +43,7 @@ public class Auto1 extends SequentialCommandGroup {
    
    
    
-    new AutoDrive(driveSubsystem, .35,0).withTimeout(OverTime),
+    new AutoDrive(driveSubsystem, -.35,0).withTimeout(OverTime),
     new IntakeCommand(i_upper, i_lower).withTimeout(MatchTime-OverTime) 
 
 

@@ -101,8 +101,8 @@ public class RobotContainer {
     // Set the options to show up in the Dashboard for selecting auto modes. If you
     // add additional auto modes you can add additional lines here with
     // autoChooser.addOption
-    autoChooser.setDefaultOption("Autonomous", new Auto1(lowerIntake, driveSubsystem, upperIntake));
-    autoChooser.addOption("Bump and Run", new Auto2(lowerIntake, driveSubsystem, upperIntake));
+    autoChooser.setDefaultOption("Autonomous", new Auto2(lowerIntake, driveSubsystem, upperIntake));
+    autoChooser.addOption("Bump and Run", new Auto1(lowerIntake, driveSubsystem, upperIntake));
   }
 
   /**
