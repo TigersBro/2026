@@ -204,6 +204,12 @@ public class CANDriveSubsystem extends SubsystemBase {
    return positionMeters;
   }
 
+  public void resetEncoders(){
+    leftEncoder.setPosition(0);
+    rightEncoder.setPosition(0);
+  }
+
+
   public void reverseRotation() {
     if (reverseRotation == true)
       reverseRotation = false;
